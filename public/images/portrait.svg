@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="550" viewBox="0 0 400 550">
+  <rect width="400" height="550" fill="#2d1b3d"/>
+  <g transform="translate(200,220)">
+    <circle cx="0" cy="-40" r="70" fill="#3d2b4d"/>
+    <ellipse cx="0" cy="60" rx="90" ry="60" fill="#3d2b4d"/>
+    <circle cx="0" cy="-40" r="65" fill="#4d3b5d"/>
+    <circle cx="-18" cy="-50" r="6" fill="#c792df" opacity="0.6"/>
+    <circle cx="18" cy="-50" r="6" fill="#c792df" opacity="0.6"/>
+    <path d="M -12 -30 Q 0 -22 12 -30" fill="none" stroke="#c792df" stroke-width="2" opacity="0.5"/>
+  </g>
+  <text x="200" y="420" text-anchor="middle" fill="#c792df" font-family="serif" font-size="16" opacity="0.7">Portrait</text>
+</svg>

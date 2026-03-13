@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#f4f2f6"/>
+  <g transform="translate(300,180)">
+    <ellipse cx="0" cy="-60" rx="80" ry="20" fill="#d0c4df" stroke="#c792df" stroke-width="1.5"/>
+    <rect x="-80" y="-60" width="160" height="50" fill="#d0c4df" stroke="none"/>
+    <line x1="-80" y1="-60" x2="-80" y2="-10" stroke="#c792df" stroke-width="1.5"/>
+    <line x1="80" y1="-60" x2="80" y2="-10" stroke="#c792df" stroke-width="1.5"/>
+    <ellipse cx="0" cy="-10" rx="80" ry="20" fill="#d0c4df" stroke="#c792df" stroke-width="1.5"/>
+    <rect x="-80" y="-10" width="160" height="50" fill="#dcabdf" stroke="none"/>
+    <line x1="-80" y1="-10" x2="-80" y2="40" stroke="#c792df" stroke-width="1.5"/>
+    <line x1="80" y1="-10" x2="80" y2="40" stroke="#c792df" stroke-width="1.5"/>
+    <ellipse cx="0" cy="40" rx="80" ry="20" fill="#dcabdf" stroke="#c792df" stroke-width="1.5"/>
+    <rect x="-80" y="40" width="160" height="50" fill="#c792df" opacity="0.5" stroke="none"/>
+    <line x1="-80" y1="40" x2="-80" y2="90" stroke="#c792df" stroke-width="1.5"/>
+    <line x1="80" y1="40" x2="80" y2="90" stroke="#c792df" stroke-width="1.5"/>
+    <ellipse cx="0" cy="90" rx="80" ry="20" fill="#c792df" opacity="0.6" stroke="#c792df" stroke-width="1.5"/>
+  </g>
+</svg>

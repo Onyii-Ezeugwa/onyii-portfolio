@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#f4f2f6"/>
+
+  <!-- App window -->
+  <rect x="120" y="40" width="360" height="320" rx="16" fill="white" stroke="#d0c4df" stroke-width="1.5"/>
+
+  <!-- Title bar -->
+  <rect x="120" y="40" width="360" height="36" rx="16" fill="#2d1b3d"/>
+  <rect x="120" y="60" width="360" height="16" fill="#2d1b3d"/>
+  <circle cx="144" cy="58" r="5" fill="#c792df"/>
+  <circle cx="162" cy="58" r="5" fill="#dcabdf"/>
+  <circle cx="180" cy="58" r="5" fill="#d0c4df"/>
+  <text x="300" y="62" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11" font-weight="600">ResumeWithOnyii</text>
+
+  <!-- Left panel: resume preview -->
+  <rect x="140" y="92" width="150" height="200" rx="8" fill="#f9f8fb" stroke="#e4e0ea" stroke-width="1"/>
+  <rect x="155" y="108" width="60" height="6" rx="3" fill="#2d1b3d"/>
+  <rect x="155" y="120" width="100" height="4" rx="2" fill="#d0c4df"/>
+  <rect x="155" y="130" width="85" height="4" rx="2" fill="#d0c4df"/>
+  <rect x="155" y="148" width="40" height="5" rx="2.5" fill="#6b5f7a"/>
+  <rect x="155" y="160" width="115" height="3" rx="1.5" fill="#dddfdf"/>
+  <rect x="155" y="168" width="105" height="3" rx="1.5" fill="#dddfdf"/>
+  <rect x="155" y="176" width="110" height="3" rx="1.5" fill="#dddfdf"/>
+  <rect x="155" y="192" width="40" height="5" rx="2.5" fill="#6b5f7a"/>
+  <rect x="155" y="204" width="115" height="3" rx="1.5" fill="#dddddf"/>
+  <rect x="155" y="212" width="95" height="3" rx="1.5" fill="#dddddf"/>
+  <rect x="155" y="220" width="108" height="3" rx="1.5" fill="#dddddf"/>
+  <rect x="155" y="236" width="40" height="5" rx="2.5" fill="#6b5f7a"/>
+  <rect x="155" y="248" width="100" height="3" rx="1.5" fill="#dddfdf"/>
+  <rect x="155" y="256" width="80" height="3" rx="1.5" fill="#dddfdf"/>
+  <rect x="155" y="272" width="50" height="14" rx="7" fill="#c792df" opacity="0.8"/>
+  <text x="180" y="282" text-anchor="middle" fill="white" font-family="sans-serif" font-size="7" font-weight="600">Upload</text>
+
+  <!-- Right panel: AI analysis -->
+  <rect x="310" y="92" width="150" height="200" rx="8" fill="#f9f8fb" stroke="#e4e0ea" stroke-width="1"/>
+  <text x="385" y="112" text-anchor="middle" fill="#2d1b3d" font-family="sans-serif" font-size="10" font-weight="600">AI Analysis</text>
+
+  <!-- ATS score circle -->
+  <circle cx="385" cy="155" r="30" fill="none" stroke="#dddfdf" stroke-width="5"/>
+  <circle cx="385" cy="155" r="30" fill="none" stroke="#c792df" stroke-width="5" stroke-dasharray="170" stroke-dashoffset="14" stroke-linecap="round" transform="rotate(-90 385 155)"/>
+  <text x="385" y="159" text-anchor="middle" fill="#2d1b3d" font-family="sans-serif" font-size="16" font-weight="700">92</text>
+  <text x="385" y="170" text-anchor="middle" fill="#6b5f7a" font-family="sans-serif" font-size="7">ATS Score</text>
+
+  <!-- Suggestions -->
+  <rect x="325" y="198" width="120" height="4" rx="2" fill="#dcabdf" opacity="0.5"/>
+  <rect x="325" y="208" width="100" height="4" rx="2" fill="#d0c4df" opacity="0.5"/>
+  <rect x="325" y="218" width="110" height="4" rx="2" fill="#dcabdf" opacity="0.5"/>
+
+  <!-- Keyword tags -->
+  <rect x="325" y="236" width="35" height="14" rx="7" fill="#c792df" opacity="0.25"/>
+  <rect x="365" y="236" width="40" height="14" rx="7" fill="#dcabdf" opacity="0.3"/>
+  <rect x="410" y="236" width="30" height="14" rx="7" fill="#d0c4df" opacity="0.4"/>
+  <rect x="325" y="256" width="45" height="14" rx="7" fill="#dcabdf" opacity="0.3"/>
+  <rect x="375" y="256" width="38" height="14" rx="7" fill="#c792df" opacity="0.25"/>
+
+  <!-- Status bar -->
+  <rect x="140" y="308" width="320" height="32" rx="8" fill="#f4f2f6"/>
+  <circle cx="160" cy="324" r="6" fill="#c792df"/>
+  <text x="175" y="327" fill="#6b5f7a" font-family="sans-serif" font-size="9">Analysis complete — 3 suggestions found</text>
+</svg>

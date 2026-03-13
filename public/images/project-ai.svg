@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#2d1b3d"/>
+  <g transform="translate(300,200)">
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#c792df" stroke-width="1" opacity="0.3"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#dcabdf" stroke-width="1" opacity="0.4"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#c792df" stroke-width="1.5" opacity="0.6"/>
+    <circle cx="0" cy="-60" r="6" fill="#c792df"/>
+    <circle cx="52" cy="30" r="6" fill="#dcabdf"/>
+    <circle cx="-52" cy="30" r="6" fill="#dcabdf"/>
+    <circle cx="0" cy="0" r="10" fill="#c792df" opacity="0.8"/>
+    <line x1="0" y1="0" x2="0" y2="-60" stroke="#c792df" stroke-width="1" opacity="0.5"/>
+    <line x1="0" y1="0" x2="52" y2="30" stroke="#dcabdf" stroke-width="1" opacity="0.5"/>
+    <line x1="0" y1="0" x2="-52" y2="30" stroke="#dcabdf" stroke-width="1" opacity="0.5"/>
+    <circle cx="-30" cy="-80" r="4" fill="#d0c4df" opacity="0.4"/>
+    <circle cx="30" cy="-80" r="4" fill="#d0c4df" opacity="0.4"/>
+    <circle cx="80" cy="-10" r="4" fill="#d0c4df" opacity="0.4"/>
+    <circle cx="-80" cy="-10" r="4" fill="#d0c4df" opacity="0.4"/>
+    <circle cx="60" cy="70" r="4" fill="#d0c4df" opacity="0.4"/>
+    <circle cx="-60" cy="70" r="4" fill="#d0c4df" opacity="0.4"/>
+  </g>
+</svg>
