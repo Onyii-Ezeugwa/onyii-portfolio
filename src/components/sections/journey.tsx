@@ -5,7 +5,7 @@ const timeline = [
     icon: GraduationCap,
     title: "Graduate Research Assistant",
     org: "Prairie View A&M University",
-    date: "Jan 2025 — Present",
+    date: "Jan 2025 - Present",
     description:
       "Researching the impact of LLMs on engineering education by evaluating ChatGPT, Claude, Perplexity AI, and GitHub Copilot. Conducted AI bias analysis using IBM AIF360, and developed student resource guides for AI-assisted learning.",
   },
@@ -13,7 +13,7 @@ const timeline = [
     icon: Shield,
     title: "Secure Center Research",
     org: "Prairie View A&M University",
-    date: "Jun 2025 — Aug 2025",
+    date: "Jun 2025 - Aug 2025",
     description:
       "Built Python-based encryption tools, a custom network packet analyzer, and a password complexity checker. Conducted vulnerability assessments using Wireshark, Nmap, Kali Linux, and PowerShell.",
   },

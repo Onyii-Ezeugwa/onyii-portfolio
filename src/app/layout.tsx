@@ -18,7 +18,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "Onyinyechi Ezeugwa | Portfolio",
   description:
-    "Portfolio of Onyinyechi Ezeugwa — Modern Systems & AI. Cybersecurity, network design, and intelligent solutions.",
+    "Portfolio of Onyinyechi Ezeugwa. Modern Systems & AI. Cybersecurity, network design, and intelligent solutions.",
 };
 
 export default function RootLayout({

@@ -12,7 +12,7 @@ const skills = [
     icon: Code,
     title: "Software Development",
     description:
-      "Building full-stack applications with Python, C++, and web technologies — from AI-powered platforms to portfolio sites.",
+      "Building full-stack applications with Python, C++, and web technologies, from AI-powered platforms to portfolio sites.",
   },
   {
     icon: Database,
@@ -32,11 +32,11 @@ export function Vision() {
         <p className="text-muted-foreground text-base lg:text-lg leading-relaxed max-w-2xl mx-auto mb-4">
           I believe technology should solve real problems. Whether it&apos;s building an
           AI-powered resume analyzer, researching how LLMs can support students, or
-          designing secure information systems — I work at the intersection of intelligent
+          designing secure information systems, I work at the intersection of intelligent
           tools and meaningful impact.
         </p>
         <p className="text-sm text-muted-purple/80 italic max-w-xl mx-auto mb-12">
-          &ldquo;Great systems aren&apos;t just technical achievements&mdash;they&apos;re
+          &ldquo;Great systems aren&apos;t just technical achievements, they&apos;re
           design philosophies. They start with empathy, flow through structure, and end
           with trust.&rdquo;
         </p>
